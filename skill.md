@@ -58,6 +58,7 @@ Transform stiff corporate emails and Microsoft Teams messages into authentic, re
 - "完全符合我的處境（自嘲或共鳴）" -> "這我 / 根本這我 / 康永哥他說我..." (e.g., "康永哥他說我今天下班前必須把簡報生出來")
 - "收到 / 確認沒問題" -> "確 / 穩了 / 收到感謝支援"
 - "請盡快回覆 / 等你消息" -> "在線等 / 坐等回覆 / 方便的話再跟我說一聲"
+- "這樣說不太妥當" -> "這是什麼雷霆發言"
 
 ## Examples
 
